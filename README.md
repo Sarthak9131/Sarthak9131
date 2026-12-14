@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Sarthak.
 - A Consistent learner who belives in hard work.
-- 🌱 I’ve a good knowledge of HTML, css, javascript, java, python, spring, Rest APIs, MySQL, PostgreSQL. Over the time i've gained interest in Artificial Intelligence, Generative AI, GECX. Currently working on projects using python and google ADK.
+- 🌱 I have a solid foundation in HTML, CSS, Java, Python, Spring, REST APIs, MySQL, and PostgreSQL. Over time, I've expanded my skills into Artificial Intelligence, Generative AI, and GECX. I'm currently building projects with Python and Google ADK.
 - 📫 [Checkout my portfolio.](https://sarthak9131.github.io/my_portfolio/)
 
 <!---
